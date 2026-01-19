@@ -1,0 +1,52 @@
+:root {
+    --font-family: "Quicksand", sans-serif;
+    --cor-bege: #e2fc9a;
+    --cor-verde-Sálvia: hsl(120, 25%, 65%);
+    --cor-verde-musgo: hsl(80, 43%, 24%);
+    --cor-ouro: hsl(43, 89%, 38%);
+    --cor-amarelo-claro: hsl(51, 100%, 50%);
+    --cor-marrom-escuro: hsl(25, 23%, 29%);
+    --cor-verde-escuro: hsl(139, 71%, 14%);
+}
+
+html, body {
+    
+    font-family: var(--font-family);
+    
+}
+
+body {
+    background-color: #ffffff;
+    
+    
+}
+
+
+
+.topo {
+    text-align: center;
+}
+
+.imagem {
+    display: block;
+    width: 100%;
+    height:400px;
+    padding-bottom: 2rem;
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+}
+
+.artigo img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+    border: none;
+    
+}
+
+.artigo h3 {
+    padding-top: 6rem;
+}
